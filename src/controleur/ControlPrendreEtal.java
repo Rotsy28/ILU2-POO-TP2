@@ -1,4 +1,4 @@
-package controleur;
+ package controleur;
 
 import villagegaulois.Village;
 import personnages.Gaulois;
@@ -11,7 +11,7 @@ public class ControlPrendreEtal {
 			Village village) {
 		this.controlVerifierIdentite = controlVerifierIdentite;
 		this.village = village;
-	}
+	} 
 
 	public boolean resteEtals() {
 		if (village.rechercherEtalVide()) {
@@ -35,5 +35,5 @@ public class ControlPrendreEtal {
 		} else {
 			return false;
 		}
-	}
+	} 
 }

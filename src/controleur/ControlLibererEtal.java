@@ -12,7 +12,7 @@ public class ControlLibererEtal {
 
 	//TODO a completer
 
-	/**
+	/** 
 	 * 
 	 * @param nomVendeur
 	 * @return donneesEtal est un tableau de chaine contenant
@@ -23,13 +23,13 @@ public class ControlLibererEtal {
 	 * 		[4] : quantité de produit vendu
 	 */
 	public String[] libererEtal(String nomVendeur) {
-		String[] donneesEtal = null;
+		String[] donneesEtal = null; 
 		Etal etal;
 		etal= controlTrouverEtalVendeur.trouverEtalVendeur(nomVendeur);
 		if (etal != null) {
 			donneesEtal= etal.etatEtal();
 		}
-		return donneesEtal;
+		return donneesEtal; 
 	}
 
 }

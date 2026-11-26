@@ -18,5 +18,6 @@ public class ControlTrouverEtalVendeur {
 			etal= village.rechercherEtal(gaulois);
 		}
 		return etal;
-	}
+	} 
 }
+  

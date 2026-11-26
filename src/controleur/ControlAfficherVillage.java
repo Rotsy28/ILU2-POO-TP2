@@ -18,6 +18,6 @@ public class ControlAfficherVillage {
 	}
 
 	public int donnerNbEtals() {
-		return village.donnerNbEtal();
+		return village.donnerNbEtal(); 
 	}
 }

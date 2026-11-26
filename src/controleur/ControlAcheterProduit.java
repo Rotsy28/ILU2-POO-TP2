@@ -17,7 +17,7 @@ public class ControlAcheterProduit {
 		this.controlTrouverEtalVendeur = controlTrouverEtalVendeur;
 	}
 
-	public String[] acheterProduit(String nomAcheteur, String nomVendeur,
+	/*public String[] acheterProduit(String nomAcheteur, String nomVendeur,
             String produit, int quantiteAcheter) {
 		Gaulois[] vendeursproduits=village.rechercherVendeursProduit(produit);
 		Etal etal= controlTrouverEtalVendeur.trouverEtalVendeur(nomVendeur);
@@ -31,7 +31,7 @@ public class ControlAcheterProduit {
 				
 			}
 		}
-	}
+	} */
 	
 	
 }

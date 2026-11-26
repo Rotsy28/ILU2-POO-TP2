@@ -16,7 +16,7 @@ public class Village {
 		villageois = new Gaulois[nbVillageoisMaximum];
 		marche = new Marche(nbEtal);
 	}
-
+ 
 	public String getNom() {
 		return nom;
 	}
@@ -42,7 +42,7 @@ public class Village {
 				if (habitant.getNom().equals(nomGaulois)) {
 					gaulois = habitant;
 				}
-			}
+			} 
 		}
 		return gaulois;
 	}
